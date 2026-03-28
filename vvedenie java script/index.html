@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя программа</title>
+</head>
+<body>
+
+<script>
+// 1. Имя пользователя
+let name = prompt("Введите ваше имя:");
+alert("Привет, " + name + "!");
+
+// 2. Возраст
+const CURRENT_YEAR = 2026;
+let birthYear = prompt("Введите год вашего рождения:");
+let age = CURRENT_YEAR - birthYear;
+alert("Вам " + age + " лет");
+
+// 3. Периметр квадрата
+let side = prompt("Введите длину стороны квадрата:");
+let perimeter = 4 * side;
+alert("Периметр квадрата: " + perimeter);
+
+// 4. Площадь круга
+let radius = prompt("Введите радиус окружности:");
+let area = Math.PI * radius * radius;
+alert("Площадь окружности: " + area);
+
+// 5. Скорость
+let distance = prompt("Введите расстояние между городами (км):");
+let time = prompt("За сколько часов хотите добраться?");
+let speed = distance / time;
+alert("Необходимая скорость: " + speed + " км/ч");
+
+// 6. Конвертер валют
+const USD_TO_EUR = 0.92; // курс
+let dollars = prompt("Введите сумму в долларах:");
+let euros = dollars * USD_TO_EUR;
+alert("Сумма в евро: " + euros);
+
+// 7. Флешка
+let flashGB = prompt("Введите объем флешки (Гб):");
+let flashMB = flashGB * 1024;
+let fileSize = 820;
+let filesCount = Math.floor(flashMB / fileSize);
+alert("Количество файлов: " + filesCount);
+
+// 8. Шоколадки
+let money = prompt("Сколько у вас денег?");
+let price = prompt("Цена одной шоколадки?");
+let count = Math.floor(money / price);
+let change = money % price;
+alert("Вы можете купить " + count + " шоколадок и у вас останется " + change);
+
+// 9. Число задом наперед
+let number = prompt("Введите трехзначное число:");
+let reversed =
+    (number % 10) * 100 +
+    (Math.floor(number / 10) % 10) * 10 +
+    Math.floor(number / 100);
+alert("Число наоборот: " + reversed);
+
+// 10. Четное или нет (без if)
+let num = prompt("Введите целое число:");
+alert("Число четное: " + (num % 2 === 0));
+</script>
+
+</body>
+</html>
